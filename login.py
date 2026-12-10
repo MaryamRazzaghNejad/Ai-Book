@@ -1,14 +1,12 @@
-# create a login in python
-import tkinter as tk
-from tkinter import messagebox
-import mysql.connector
+# create a login in bash 
 
-def login():
-    username = username_entry.get()
-    password = password_entry.get()
+echo "Enter your username: "
+read username
+echo "Enter your password: "
+read password
 
-    if username == "" or password == "":
-        messagebox.showerror("Error", "Please enter a username and password")
-        return
-
-    conn = mysql.connector.connect(host="localhost", user="root", password="", database="login")
+if [ "$username" == "admin" && "$password" == "123456" ]; then
+    echo "Login successful"
+else
+    echo "Login failed"
+fi
